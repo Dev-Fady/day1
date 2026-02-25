@@ -1,0 +1,16 @@
+
+<h1>
+    {{myStores.name}}
+</h1>
+
+<img [src]="myStores.imgUrl" alt="store image">
+
+<!-- loop for arr -->
+
+<h3 *ngFor="let branch of myStores.branches">{{branch}}</h3>
+
+<!-- ng 17 -->
+
+<!-- @for(let branch of myStores.branches) {
+    <h3>{{branch}}</h3>
+} -->
